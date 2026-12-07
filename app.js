@@ -75,7 +75,9 @@
   }
 
   // ---------- Música: Max Richter, On the Nature of Daylight ----------
-  const VIDEO = "Z01R1c0v_hY";
+  // 1) Max Richter · On the Nature of Daylight  2) Def Leppard · When Love And Hate Collide
+  const CANCIONES = ["Z01R1c0v_hY", "kJOdVRYKmJU"];
+  let cancion = 0;
   const btn = document.getElementById("musicBtn");
   const musica = {
     player: null, listo: false, quiere: false, sonando: false,
@@ -85,11 +87,15 @@
   btn.addEventListener("click", () => (musica.sonando ? musica.pause() : musica.play()));
   window.onYouTubeIframeAPIReady = () => {
     musica.player = new YT.Player("yt", {
-      videoId: VIDEO, width: 200, height: 200,
-      playerVars: { autoplay: 0, controls: 0, loop: 1, playlist: VIDEO, playsinline: 1 },
+      videoId: CANCIONES[0], width: 200, height: 200,
+      playerVars: { autoplay: 0, controls: 0, playsinline: 1 },
       events: {
         onReady: (e) => { musica.listo = true; e.target.setVolume(80); if (musica.quiere) e.target.playVideo(); },
         onStateChange: (e) => {
+          if (e.data === YT.PlayerState.ENDED) {
+            cancion = (cancion + 1) % CANCIONES.length;
+            e.target.loadVideoById(CANCIONES[cancion]);
+          }
           musica.sonando = e.data === YT.PlayerState.PLAYING;
           btn.classList.toggle("playing", musica.sonando);
         }
