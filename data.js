@@ -8,11 +8,11 @@ const INICIO = "2023-12-07T00:00:00-05:00"; // el día que empezó todo
 
 const CAPITULOS = [
   {
-    fecha: "2023 — 2024",
+    fecha: "2022 — 2024",
     lugar: "Bogotá",
     titulo: "Donde todo empezó",
-    texto: "Antes de ser «nosotros» ya éramos tú y yo: las primeras salidas, las primeras fotos y esa sonrisa tuya que me ganó desde el principio. El 7 de diciembre de 2023 le pusimos nombre a lo que ya sentíamos.",
-    fotos: [14, 15, 16, 17, 18, 130, 131]
+    texto: "Nos conocimos a finales de 2022 y, dos meses después, ya estábamos juntos prendiendo velitas el 7 de diciembre. Antes de ser «nosotros» ya éramos tú y yo: las primeras salidas, las primeras fotos y esa sonrisa tuya que me ganó desde el principio. Exactamente un año después de esa noche, el 7 de diciembre de 2023, le pusimos nombre a lo que ya sentíamos.",
+    fotos: [131, 14, 15, 16, 17, 18, 130]
   },
   {
     fecha: "Septiembre — Octubre 2024",
@@ -124,7 +124,7 @@ const PIES = {
   108: "Disneyland París", 113: "El castillo", 115: "Candados sobre el Sena", 116: "El Sena",
   118: "Ámsterdam", 122: "De la mano en Ámsterdam",
   123: "Römerberg, Frankfurt", 124: "Wiesbaden",
-  126: "Videollamadas", 130: "Con los amigos", 131: "Noche de velitas",
+  126: "Videollamadas", 130: "Con los amigos", 131: "Noche de velitas, 2022",
   132: "Mirador de Medellín", 133: "Salidas internacionales: ¡nos vamos!",
   134: "Playas de Panamá", 135: "Recuerdos de Panamá", 128: "Rumbo a Panamá", 129: "Panamá"
 };
