@@ -46,7 +46,7 @@ const CAPITULOS = [
     fecha: "Abril — Junio 2025",
     lugar: "Bogotá",
     titulo: "Planes de fin de semana",
-    texto: "Salitre magino, restaurantes nuevos y cualquier excusa para estar juntos.",
+    texto: "Salitre magico, restaurantes nuevos y cualquier excusa para estar juntos.",
     fotos: [41, 42, 49]
   },
   {
