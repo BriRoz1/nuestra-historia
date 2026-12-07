@@ -12,14 +12,14 @@ const CAPITULOS = [
     lugar: "Bogotá",
     titulo: "Donde todo empezó",
     texto: "Antes de ser «nosotros» ya éramos tú y yo: las primeras salidas, las primeras fotos y esa sonrisa tuya que me ganó desde el principio. El 7 de diciembre de 2023 le pusimos nombre a lo que ya sentíamos.",
-    fotos: [14, 15, 16, 17, 18]
+    fotos: [14, 15, 16, 17, 18, 130, 131]
   },
   {
     fecha: "Septiembre — Octubre 2024",
     lugar: "Bogotá",
     titulo: "Lo cotidiano también es nuestro",
     texto: "Almuerzos, paseos de domingo y tu mano en la mía. Descubrí que los días normales contigo nunca son normales.",
-    fotos: [19, 20, 21, 22]
+    fotos: [19, 20, 21, 22, 136]
   },
   {
     fecha: "6 — 8 de diciembre de 2024",
@@ -40,7 +40,7 @@ const CAPITULOS = [
     lugar: "Medellín y Guatapé",
     titulo: "La ciudad de la eterna primavera",
     texto: "Empezamos el año viajando. Medellín de noche y, al día siguiente, subimos la Piedra del Peñol para ver Guatapé desde arriba. Valió cada escalón.",
-    fotos: [33, 34, 35, 36, 37, 38, 39, 40]
+    fotos: [33, 34, 35, 132, 36, 37, 38, 39, 40]
   },
   {
     fecha: "Abril — Junio 2025",
@@ -69,6 +69,7 @@ const CAPITULOS = [
     titulo: "Nuestra gran aventura",
     texto: "El viaje con el que tantas veces soñamos. Dieciocho días, cuatro países y mil fotos, siempre juntos.",
     grande: true,
+    fotos: [133],
     paradas: [
       { lugar: "Alemania", titulo: "Otoño de verdad", texto: "Hojas naranjas, bosque y mucho frío. Nuestro primer otoño juntos.", fotos: [53, 54, 55, 56, 57] },
       { lugar: "Roma", titulo: "Roma, la ciudad eterna", texto: "San Pedro bajo la luna, el Castel Sant'Angelo de noche, el Coliseo, el Foro y la Fontana di Trevi. Caminamos por siglos de historia escribiendo la nuestra.", fotos: [58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80] },
@@ -92,8 +93,8 @@ const CAPITULOS = [
     fecha: "Mayo 2026",
     lugar: "Panamá",
     titulo: "Volver a volar juntos",
-    texto: "Otra vez en un avión, otra vez lado a lado, rumbo a una nueva aventura.",
-    fotos: [128, 129]
+    texto: "Otra vez en un avión, otra vez lado a lado, rumbo a una nueva aventura: mar, arena y atardeceres en Panamá.",
+    fotos: [128, 129, 134, 135]
   }
 ];
 
@@ -123,7 +124,9 @@ const PIES = {
   108: "Disneyland París", 113: "El castillo", 115: "Candados sobre el Sena", 116: "El Sena",
   118: "Ámsterdam", 122: "De la mano en Ámsterdam",
   123: "Römerberg, Frankfurt", 124: "Wiesbaden",
-  126: "Videollamadas", 128: "Rumbo a Panamá", 129: "Panamá"
+  126: "Videollamadas", 130: "Con los amigos", 131: "Noche de velitas",
+  132: "Mirador de Medellín", 133: "Salidas internacionales: ¡nos vamos!",
+  134: "Playas de Panamá", 135: "Recuerdos de Panamá", 128: "Rumbo a Panamá", 129: "Panamá"
 };
 
 // Lugares del mapa
