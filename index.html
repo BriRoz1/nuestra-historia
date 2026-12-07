@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jimena & Andrés · Nuestra historia</title>
+<meta name="description" content="Tres años de nuestra historia, en fotos.">
+<meta property="og:title" content="Jimena & Andrés · Nuestra historia">
+<meta property="og:description" content="Tres años juntos. Feliz aniversario, mi amor.">
+<meta property="og:image" content="https://briroz1.github.io/nuestra-historia/img/full/p107.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Caveat:wght@500;700&family=Nunito+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="locked">
+
+<!-- Sobre de bienvenida -->
+<div id="intro" class="intro">
+  <div class="intro-inner">
+    <p class="intro-para">Para</p>
+    <h1 class="intro-name">Jimena</h1>
+    <p class="intro-sub">de quien te ama, Andrés</p>
+    <button id="openBtn" class="seal" aria-label="Abrir">
+      <span>❤</span>
+    </button>
+    <p class="intro-hint">toca para abrir</p>
+  </div>
+</div>
+
+<!-- Portada -->
+<header class="hero">
+  <div class="hero-bg" style="background-image:url('img/full/p107.jpg')"></div>
+  <div class="hero-content">
+    <p class="hero-kicker">7 de diciembre · 2023 — 2026</p>
+    <h1 class="hero-title">Jimena <span class="amp">&</span> Andrés</h1>
+    <p class="hero-sub">Tres años de nuestra historia</p>
+    <div class="counter" id="counter">
+      <div><b id="c-days">0</b><span>días</span></div>
+      <div><b id="c-hours">0</b><span>horas</span></div>
+      <div><b id="c-min">0</b><span>minutos</span></div>
+      <div><b id="c-sec">0</b><span>segundos</span></div>
+    </div>
+    <p class="counter-label">y contando…</p>
+  </div>
+  <a href="#historia" class="scroll-down" aria-label="Bajar">↓</a>
+</header>
+
+<!-- Cifras -->
+<section class="stats reveal">
+  <div><b>3</b><span>años</span></div>
+  <div><b>6</b><span>países</span></div>
+  <div><b>18</b><span>lugares</span></div>
+  <div><b>130</b><span>fotos</span></div>
+  <div><b>∞</b><span>besos</span></div>
+</section>
+
+<!-- Línea del tiempo -->
+<main id="historia" class="timeline"></main>
+
+<!-- De la mano -->
+<section class="hands reveal">
+  <h2 class="section-title">Siempre de la mano</h2>
+  <p class="section-sub">De Bogotá a París, la misma mano.</p>
+  <div class="hands-strip" id="hands"></div>
+</section>
+
+<!-- Mapa -->
+<section class="map-section reveal">
+  <h2 class="section-title">Los lugares donde hemos sido felices</h2>
+  <p class="section-sub">6 países y 18 lugares, y nos falta el resto del mundo.</p>
+  <div class="map-buttons">
+    <button data-view="colombia">Colombia</button>
+    <button data-view="europa">Europa</button>
+    <button data-view="todo" class="active">Todo</button>
+  </div>
+  <div id="map"></div>
+</section>
+
+<!-- Más momentos -->
+<section class="extra reveal">
+  <h2 class="section-title">Más momentos nuestros</h2>
+  <div class="grid" id="extra"></div>
+</section>
+
+<section class="extra cositas reveal">
+  <h2 class="section-title">Nuestras cositas</h2>
+  <p class="section-sub">Porque el amor también son stickers y memes.</p>
+  <div class="grid small" id="cositas"></div>
+</section>
+
+<!-- Carta (se muestra cuando tenga texto) -->
+<section class="letter reveal" id="carta" hidden>
+  <div class="paper">
+    <p class="letter-greeting">Mi amor,</p>
+    <div class="letter-body"></div>
+    <p class="letter-sign">Tuyo, siempre,<br>Andrés</p>
+  </div>
+</section>
+
+<!-- Final -->
+<footer class="finale">
+  <div class="finale-bg" style="background-image:url('img/full/p102.jpg')"></div>
+  <div class="finale-content reveal">
+    <p class="finale-kicker">7 · 12 · 2026</p>
+    <h2>Feliz aniversario, Jimena</h2>
+    <p>Gracias por estos tres años. Lo mejor todavía no lo hemos vivido.</p>
+    <p class="heart">❤</p>
+    <p class="te-amo">Te amo.</p>
+  </div>
+</footer>
+
+<!-- Visor de fotos -->
+<div id="lightbox" class="lightbox" hidden>
+  <button class="lb-close" aria-label="Cerrar">×</button>
+  <button class="lb-prev" aria-label="Anterior">‹</button>
+  <figure>
+    <img id="lb-img" alt="">
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+  <button class="lb-next" aria-label="Siguiente">›</button>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="fechas.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
