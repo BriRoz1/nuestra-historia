@@ -74,11 +74,38 @@
     document.getElementById("carta").hidden = false;
   }
 
+  // ---------- Música: Max Richter, On the Nature of Daylight ----------
+  const VIDEO = "Z01R1c0v_hY";
+  const btn = document.getElementById("musicBtn");
+  const musica = {
+    player: null, listo: false, quiere: false, sonando: false,
+    play() { this.quiere = true; btn.hidden = false; if (this.listo) this.player.playVideo(); },
+    pause() { this.quiere = false; if (this.listo) this.player.pauseVideo(); },
+  };
+  btn.addEventListener("click", () => (musica.sonando ? musica.pause() : musica.play()));
+  window.onYouTubeIframeAPIReady = () => {
+    musica.player = new YT.Player("yt", {
+      videoId: VIDEO, width: 200, height: 200,
+      playerVars: { autoplay: 0, controls: 0, loop: 1, playlist: VIDEO, playsinline: 1 },
+      events: {
+        onReady: (e) => { musica.listo = true; e.target.setVolume(80); if (musica.quiere) e.target.playVideo(); },
+        onStateChange: (e) => {
+          musica.sonando = e.data === YT.PlayerState.PLAYING;
+          btn.classList.toggle("playing", musica.sonando);
+        }
+      }
+    });
+  };
+  const yt = document.createElement("script");
+  yt.src = "https://www.youtube.com/iframe_api";
+  document.head.appendChild(yt);
+
   // ---------- Sobre de bienvenida ----------
   if (location.hash === "#abierto") { document.getElementById("intro").classList.add("gone"); document.body.classList.remove("locked"); }
   document.getElementById("openBtn").addEventListener("click", () => {
     document.getElementById("intro").classList.add("gone");
     document.body.classList.remove("locked");
+    musica.play();
   });
 
   // ---------- Contador ----------

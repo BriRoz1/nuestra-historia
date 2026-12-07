@@ -177,11 +177,11 @@ button { font: inherit; cursor: pointer; }
 .paper {
   max-width: 40rem; margin: 0 auto; padding: clamp(2rem, 6vw, 3.5rem);
   background: var(--paper);
-  background-image: repeating-linear-gradient(transparent 0 2.15rem, #f0e2da 2.15rem calc(2.15rem + 1px));
+  border-top: 4px solid var(--rose-soft);
   border-radius: 6px; box-shadow: 0 20px 50px rgba(58,42,43,.12);
-  font-family: var(--hand); font-size: 1.55rem; line-height: 2.15rem;
+  font-family: var(--hand); font-size: 1.5rem; line-height: 1.55;
 }
-.paper p { margin: 0 0 2.15rem; }
+.paper p { margin: 0 0 1.3rem; }
 .letter-greeting { color: var(--rose); font-size: 1.9rem; }
 .letter-sign { text-align: right; margin-bottom: 0 !important; }
 
@@ -218,3 +218,17 @@ button { font: inherit; cursor: pointer; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .hero-bg, .seal, .finale .heart, .scroll-down { animation: none; }
 }
+
+/* ---------- Música ---------- */
+#yt-wrap { position: fixed; left: -10000px; top: 0; width: 200px; height: 200px; overflow: hidden; }
+.music-btn {
+  position: fixed; right: 1rem; bottom: 1rem; z-index: 150;
+  width: 52px; height: 52px; border-radius: 50%; border: none;
+  background: rgba(255,253,249,.92); color: var(--rose); font-size: 1.5rem;
+  box-shadow: 0 6px 20px rgba(58,42,43,.25); backdrop-filter: blur(6px);
+}
+.music-btn[hidden] { display: none; }
+.music-btn.playing .note { display: inline-block; animation: sway 1.4s ease-in-out infinite; }
+.music-btn:not(.playing) { opacity: .7; }
+.music-btn:not(.playing)::after { content: ""; position: absolute; left: 12px; right: 12px; top: 50%; height: 2px; background: var(--rose); transform: rotate(-45deg); }
+@keyframes sway { 50% { transform: rotate(-12deg) scale(1.1); } }

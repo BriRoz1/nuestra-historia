@@ -155,4 +155,28 @@ const LUGARES = [
 //  CARTA — escribe aquí tu carta (deja una línea en blanco entre párrafos).
 //  Mientras esté vacía, la sección de la carta no aparece.
 // =====================================================================
-const CARTA = ``;
+const CARTA = `
+¿Qué te digo? Tres años… aunque, si soy sincero, cuatro sería lo correcto. Es algo extraño, algo único y, sobre todo, algo que jamás llegué a imaginar. Después de mis relaciones fallidas, nunca esperé encontrar a alguien como tú: con tu carisma, tu amor, tu alegría, tu luz, tu sinceridad y tu dedicación.
+
+En estos años he aprendido y vivido tantas cosas que aquel Andrés de ocho años jamás imaginó experimentar, y todo es gracias a ti. Has estado en tantos momentos de mi vida que todo parece encajar, como si hubieras sido hecha a mi medida. Más allá de todo, fuiste el ángel que llegó a rescatar a este hombre.
+
+Cada día me demuestras lo equivocado que estaba sobre lo que significa amar a alguien. Eso que yo creía que era amar, o ser amado, nunca fue real… hasta que llegaste tú y me enseñaste lo que de verdad es ser amado por una persona. No tengo forma de agradecerte ni de expresarte lo agradecido que estoy contigo: me enseñaste a creer, a vivir y a amar, y cada día me enseñas algo nuevo que me hace mejor.
+
+Sé que en nuestros inicios fui realmente jodido, hiriente, pero cada día intentaba ser mejor para ti, cambiar todo eso que te lastimaba, para amarte como realmente lo mereces. Sé que he cometido errores, cosas que jamás debí haber hecho, y no sabes el peso que cargo por ellas. Pero también me han enseñado. Créeme que día a día pienso en qué hago mal, en cómo corregirlo y en cómo mostrarte la persona que soy y que quiero ser; en cómo darte la mejor versión de mí, así como tú me das la mejor versión de ti.
+
+Amor, ya son cuatro años desde que te conocí. Cuatro años de experiencias, peleas, discusiones, ratos amargos y ratos alegres, pero, sobre todo, de momentos de felicidad: nuestros viajes, nuestros problemas, todo eso nos hace ser quienes somos. Para mí, una discusión es un momento de desahogo que compartimos y superamos juntos, y eso es lo que hace especial lo nuestro.
+
+Espero pronto poder vivir a tu lado en una casita y formar el hogar que tanto hemos soñado: bailar contigo, cenar a tu lado y despertar cada día junto a ti. Porque hoy extraño esa sensación de abrir los ojos y verte a mi lado.
+
+Sabes bien todo lo que hemos vivido y cómo eso nos ha hecho más fuertes cada día. Es increíble a dónde ha llegado nuestra relación: una relación sana, fuerte, dedicada y, lo más importante, llena de amor.
+
+Gracias, amor, por todo lo que haces por mí: por cada detalle, por cada regalo que siento que es demasiado (obvio, nunca me habían dado algo así), por cada pelea, cada beso, cada viaje y cada instante en el que solo somos tú y yo. Gracias por mostrarme tu corazón, tu vida, tu pasado, tu presente y tus sueños; sueños que comparto y que, cada vez que cumples uno, se vuelven nuestros pequeños logros, de esos de los que deberíamos estar orgullosos. No sabes lo feliz que me hace tenerte a mi lado.
+
+Hoy también quiero pedirte perdón. Perdón por cada lágrima derramada, por cada momento en que dudaste de mi amor, por cada noche de duda y por cada mal trago. Perdóname por todo lo que te hice vivir. Créeme que día a día, noche a noche, intento dar lo mejor de mí y superar mis problemas y mi tristeza, porque tú eres la única que pudo rescatarme de ese vacío en el que me encontraba.
+
+Fuiste tú quien me enseñó a superarme y a creer en mí. Eres la mujer que ha dedicado cuatro años a amarme y a enseñarme a dar los pasos que jamás me atreví a dar solo. Me enseñaste a soñar, a volar y a vencer mis miedos; me enseñaste que, por fin, esa espera de años se había acabado.
+
+Infinitas gracias por amarme siempre, por dedicarme tu tiempo, por mantenerme vivo y por darme esperanzas y sueños. Y, lo más importante, por darme el motivo más grande para seguir luchando en esta vida: tú.
+
+Te amo con toda mi alma y todo mi corazón, mi pedacito de galaxia eterna.
+`;
