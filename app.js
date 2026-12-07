@@ -74,37 +74,26 @@
     document.getElementById("carta").hidden = false;
   }
 
-  // ---------- Música: Max Richter, On the Nature of Daylight ----------
-  // 1) Max Richter · On the Nature of Daylight  2) Def Leppard · When Love And Hate Collide
-  const CANCIONES = ["Z01R1c0v_hY", "kJOdVRYKmJU"];
+  // ---------- Música (archivos propios, sin anuncios) ----------
+  // 1) Goo Goo Dolls · Iris   2) Max Richter · On the Nature of Daylight   (luego se repite)
+  const CANCIONES = ["audio/01-iris.mp3", "audio/02-daylight.mp3"];
   let cancion = 0;
   const btn = document.getElementById("musicBtn");
+  const audio = new Audio(CANCIONES[0]);
+  audio.preload = "auto";
+  audio.volume = 0.8;
   const musica = {
-    player: null, listo: false, quiere: false, sonando: false,
-    play() { this.quiere = true; btn.hidden = false; if (this.listo) this.player.playVideo(); },
-    pause() { this.quiere = false; if (this.listo) this.player.pauseVideo(); },
+    play() { btn.hidden = false; audio.play().catch(() => btn.classList.remove("playing")); },
+    pause() { audio.pause(); },
   };
-  btn.addEventListener("click", () => (musica.sonando ? musica.pause() : musica.play()));
-  window.onYouTubeIframeAPIReady = () => {
-    musica.player = new YT.Player("yt", {
-      videoId: CANCIONES[0], width: 200, height: 200,
-      playerVars: { autoplay: 0, controls: 0, playsinline: 1 },
-      events: {
-        onReady: (e) => { musica.listo = true; e.target.setVolume(80); if (musica.quiere) e.target.playVideo(); },
-        onStateChange: (e) => {
-          if (e.data === YT.PlayerState.ENDED) {
-            cancion = (cancion + 1) % CANCIONES.length;
-            e.target.loadVideoById(CANCIONES[cancion]);
-          }
-          musica.sonando = e.data === YT.PlayerState.PLAYING;
-          btn.classList.toggle("playing", musica.sonando);
-        }
-      }
-    });
-  };
-  const yt = document.createElement("script");
-  yt.src = "https://www.youtube.com/iframe_api";
-  document.head.appendChild(yt);
+  audio.addEventListener("ended", () => {
+    cancion = (cancion + 1) % CANCIONES.length;
+    audio.src = CANCIONES[cancion];
+    audio.play().catch(() => {});
+  });
+  audio.addEventListener("play", () => btn.classList.add("playing"));
+  audio.addEventListener("pause", () => btn.classList.remove("playing"));
+  btn.addEventListener("click", () => (audio.paused ? musica.play() : musica.pause()));
 
   // ---------- Sobre de bienvenida ----------
   if (location.hash === "#abierto") { document.getElementById("intro").classList.add("gone"); document.body.classList.remove("locked"); }
