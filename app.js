@@ -131,10 +131,24 @@
   setInterval(tick, 1000);
 
   // ---------- Aparecer al hacer scroll ----------
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("visible"); io.unobserve(e.target); } });
-  }, { threshold: 0.08 });
-  document.querySelectorAll(".reveal").forEach((r) => io.observe(r));
+  // Solo se animan las secciones más bajas que la pantalla y que aún no se ven;
+  // las largas (como Europa) se muestran siempre, para que nunca queden ocultas.
+  const mostrarYa = (r) => r.classList.remove("pre");
+  const revisar = () => document.querySelectorAll(".reveal.pre").forEach((r) => {
+    if (r.getBoundingClientRect().top < innerHeight - 40) mostrarYa(r);
+  });
+  document.querySelectorAll(".reveal").forEach((r) => {
+    if (r.offsetHeight < innerHeight * 0.9 && r.getBoundingClientRect().top > innerHeight) r.classList.add("pre");
+  });
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { mostrarYa(e.target); io.unobserve(e.target); } });
+    }, { threshold: 0 });
+    document.querySelectorAll(".reveal.pre").forEach((r) => io.observe(r));
+  }
+  addEventListener("scroll", revisar, { passive: true });
+  addEventListener("resize", revisar);
+  setInterval(revisar, 500); // respaldo por si un navegador no avisa del scroll
 
   // ---------- Visor de fotos ----------
   const lb = $("lightbox"), lbImg = $("lb-img"), lbCap = $("lb-cap");
